@@ -530,6 +530,28 @@ body {
     margin-top: 9px;
 }
 
+/* 広報班：3列の下に横幅いっぱいで表示 */
+.member-wide {
+    float: none;
+    clear: both;
+    width: 100%;
+    padding-top: 40px;
+}
+
+.member-wide-teams {
+    display: flex;
+    gap: 35px;
+}
+
+.member-wide-teams .one-member {
+    flex: 1;
+}
+
+/* 名前の途中で改行しない */
+.member-name {
+    white-space: nowrap;
+}
+
 .bg-footer {
     background-color: #4D4D4D;
 }
